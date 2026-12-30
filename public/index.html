@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan Chitral trips with seasonal route and weather-risk information.">
+  <title>Chitral Trip Planner</title>
+  <link rel="icon" href="/assets/markhor.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Chitral Trip Planner home"><img src="/assets/markhor.svg" alt="" width="44" height="44"><span>Chitral Trip Planner</span></a>
+    <a class="nav-link" href="#trip-form">Plan a trip</a>
+  </header>
+  <a class="skip" href="#trip-form">Skip to trip form</a>
+  <main class="page-shell">
+    <section class="hero">
+      <h1>Check the road before you plan the days</h1>
+      <p class="hero-copy">See seasonal access and weather risk for a Chitral route, then draft a day-by-day plan with time set aside for delays.</p>
+    </section>
+
+    <div class="safety-banner" role="note"><span class="warning-icon">!</span><p id="disclaimer">Mountain weather and road conditions can change rapidly. Risk assessments and travel buffers are indicative only. Verify current conditions and official road advisories before departure. Never travel on officially closed or unsafe routes.</p></div>
+
+    <section class="planner-grid">
+      <form id="trip-form" class="panel form-panel">
+        <div class="section-heading"><div><h2>Trip details</h2></div></div>
+        <label>Starting point<select id="origin" required></select></label>
+        <label>Destination<select id="destination" required></select></label>
+        <div class="field-row">
+          <label>Travel date<input id="travel-date" type="date" required></label>
+          <label>Days available<input id="days" type="number" min="1" max="21" value="3" required></label>
+        </div>
+        <div class="field-row">
+          <label>Vehicle<select id="vehicle"><option value="4x4">4x4</option><option value="car">Car</option><option value="motorcycle">Motorcycle</option></select></label>
+          <label>Road condition<select id="road-status"><option value="unknown">Unknown</option><option value="open">Open</option><option value="restricted">Restricted</option><option value="closed">Closed</option></select></label>
+        </div>
+        <div class="form-divider"></div>
+        <div class="section-heading compact"><div><h3>Weather information</h3></div></div>
+        <label>Weather source<select id="weather-mode"><option value="sample">Sample data (offline)</option><option value="live">Live forecast (Open-Meteo)</option><option value="manual">Enter conditions manually</option></select></label>
+        <div id="manual-weather" class="manual-weather hidden">
+          <p class="field-help">Leave fields empty if unknown. Missing values are scored cautiously.</p>
+          <div class="field-row"><label>Temperature (°C)<input id="temperature" type="number" step="any" placeholder="Unknown"></label><label>Snowfall (cm)<input id="snowfall" type="number" min="0" step="any" placeholder="Unknown"></label></div>
+          <div class="field-row"><label>Rainfall (mm)<input id="rainfall" type="number" min="0" step="any" placeholder="Unknown"></label><label>Visibility (km)<input id="visibility" type="number" min="0" step="any" placeholder="Unknown"></label></div>
+        </div>
+        <div class="form-divider"></div>
+        <fieldset><legend>Interests <span class="optional">(optional)</span></legend><div class="interest-list"><label><input type="checkbox" name="interest" value="culture"> Culture</label><label><input type="checkbox" name="interest" value="nature"> Nature</label><label><input type="checkbox" name="interest" value="photography"> Photography</label><label><input type="checkbox" name="interest" value="relaxation"> Relaxation</label><label><input type="checkbox" name="interest" value="hot springs"> Hot springs</label><label><input type="checkbox" name="interest" value="food"> Food</label></div></fieldset>
+        <label>Additional preferences <span class="optional">(optional)</span><textarea id="note" maxlength="300" rows="2" placeholder="For example: easy walks, time for photos"></textarea></label>
+        <button class="button button-primary" type="submit" id="assess-button">Assess trip risk </button>
+        <p class="form-footnote">Risk assessment uses deterministic Python rules. It does not guarantee road safety.</p>
+      </form>
+
+      <div class="results-column">
+        <section class="panel result-panel" aria-live="polite">
+          <div class="section-heading"><div><h2>Risk assessment</h2></div></div>
+          <div id="load-error" class="load-error hidden" role="alert"><p></p><button type="button" id="retry-button">Try again</button></div>
+          <div id="empty-state" class="empty-state"><div class="mountain-icon"></div><h3>No assessment yet</h3><p>Fill in your trip details and select “Assess trip risk”.</p></div>
+          <div id="assessment-result" class="hidden">
+            <div class="risk-summary"><div><span class="metric-label">RISK SCORE</span><div class="score-line"><strong id="risk-score">—</strong><span>/ 100</span></div></div><div id="risk-category" class="risk-pill">—</div></div>
+            <div class="score-track"><span id="score-fill"></span></div>
+            <p id="suitability" class="suitability"></p>
+            <div class="buffer-card"><span class="buffer-icon">◷</span><div><span class="metric-label">RECOMMENDED TRAVEL BUFFER</span><strong id="buffer-text">—</strong></div></div>
+            <div class="subsection"><h3>Weather snapshot</h3><p id="weather-source" class="source-label"></p><div id="weather-values" class="weather-grid"></div></div>
+            <div class="subsection"><h3>Risk factor breakdown</h3><div id="risk-factors" class="factor-list"></div></div>
+            <div class="subsection"><h3>Seasonal advisories</h3><ul id="advisories" class="advisory-list"></ul></div>
+            <div class="subsection"><h3>Precautions</h3><ul id="recommendations" class="advisory-list"></ul></div>
+            <button id="itinerary-button" class="button button-secondary" type="button">Generate day-wise itinerary </button>
+          </div>
+        </section>
+        <section id="itinerary-panel" class="panel itinerary-panel hidden" aria-live="polite"><div class="section-heading"><div><h2>Day-wise itinerary</h2></div></div><p id="itinerary-source" class="source-label"></p><div id="itinerary-content" class="itinerary-content"></div></section>
+      </div>
+    </section>
+    <footer><span>Planning support for Chitral, Khyber Pakhtunkhwa. Not an official road advisory.</span><a href="/docs" target="_blank" rel="noreferrer">API documentation</a></footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/assets/script.js" defer></script>
+</body>
+</html>

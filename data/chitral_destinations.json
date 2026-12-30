@@ -1,0 +1,431 @@
+{
+  "_note": "Compiled from public web sources on 2026-12-30. Distances, durations, elevations and month-by-month access are approximate planning estimates, not official or live data.",
+  "origins": [
+    {
+      "id": "chitral",
+      "name": "Chitral Town",
+      "gateway": null,
+      "gateway_elevation_m": null,
+      "distance_to_chitral_km": 0,
+      "hours_to_chitral": 0.0,
+      "note": "Starting inside the district.",
+      "gateway_requires_4x4": false,
+      "gateway_access": null
+    },
+    {
+      "id": "peshawar",
+      "name": "Peshawar",
+      "gateway": "Lowari Tunnel",
+      "gateway_elevation_m": 2800,
+      "distance_to_chitral_km": 340,
+      "hours_to_chitral": 9.0,
+      "note": "Via Dir and the Lowari Tunnel; published distances vary (about 320 to 370 km). Snow can close the tunnel approaches. The 2,800 m elevation is an unsourced conservative assumption.",
+      "gateway_requires_4x4": false,
+      "gateway_access": {
+        "1": "limited",
+        "2": "limited",
+        "3": "limited",
+        "4": "open",
+        "5": "open",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "open",
+        "11": "open",
+        "12": "limited"
+      }
+    },
+    {
+      "id": "gilgit",
+      "name": "Gilgit",
+      "gateway": "Shandur Pass",
+      "gateway_elevation_m": 3720,
+      "distance_to_chitral_km": 400,
+      "hours_to_chitral": 14.0,
+      "note": "Via Shandur Pass, usually impassable in winter. Distance is approximate.",
+      "gateway_requires_4x4": true,
+      "gateway_access": {
+        "1": "typically_closed",
+        "2": "typically_closed",
+        "3": "typically_closed",
+        "4": "typically_closed",
+        "5": "limited",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "limited",
+        "11": "typically_closed",
+        "12": "typically_closed"
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "id": "chitral_town",
+      "name": "Chitral Town (Shahi Fort and Shahi Mosque)",
+      "location": "Lower Chitral",
+      "latitude": 35.851,
+      "longitude": 71.786,
+      "elevation_m": 1500,
+      "distance_km": 0,
+      "duration_hours": 0.0,
+      "best_season": "April to October",
+      "access": {
+        "1": "open",
+        "2": "open",
+        "3": "open",
+        "4": "open",
+        "5": "open",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "open",
+        "11": "open",
+        "12": "open"
+      },
+      "requires_4x4": false,
+      "route_pass": null,
+      "activities": [
+        {
+          "text": "Visit the Shahi Fort and Shahi Mosque area",
+          "tags": [
+            "culture",
+            "photography"
+          ]
+        },
+        {
+          "text": "Walk through the town bazaar",
+          "tags": [
+            "culture",
+            "food"
+          ]
+        }
+      ],
+      "advisory": "District base. Flights are weather dependent; keep a road alternative.",
+      "sources": [
+        "https://en-us.topographic-map.com/map-4llqgp/Mastuj-Tehsil/"
+      ]
+    },
+    {
+      "id": "kalash_bumburet",
+      "name": "Kalash Valley (Bumburet)",
+      "location": "Lower Chitral, via Ayun",
+      "latitude": 35.7006,
+      "longitude": 71.6917,
+      "elevation_m": 2100,
+      "distance_km": 36,
+      "duration_hours": 2.0,
+      "best_season": "April to October",
+      "access": {
+        "1": "limited",
+        "2": "limited",
+        "3": "limited",
+        "4": "open",
+        "5": "open",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "open",
+        "11": "limited",
+        "12": "limited"
+      },
+      "requires_4x4": false,
+      "route_pass": null,
+      "activities": [
+        {
+          "text": "Visit Kalasha villages in Bumburet, respecting local customs and privacy",
+          "tags": [
+            "culture",
+            "photography"
+          ]
+        },
+        {
+          "text": "Explore the valley scenery",
+          "tags": [
+            "nature",
+            "photography"
+          ]
+        }
+      ],
+      "advisory": "Narrow mountain road; snow can block Kalash valley roads for days in winter. 4x4 recommended. Published elevations differ (about 1,670 to 2,290 m).",
+      "sources": [
+        "https://www.komoot.com/highlight/5581517",
+        "https://guidetopakistan.pk/?p=986",
+        "https://www.dawn.com/news/2053546"
+      ]
+    },
+    {
+      "id": "garam_chashma",
+      "name": "Garam Chashma Hot Springs",
+      "location": "Lotkoh Valley, Lower Chitral",
+      "latitude": 35.9933,
+      "longitude": 71.5597,
+      "elevation_m": 2550,
+      "distance_km": 45,
+      "duration_hours": 2.5,
+      "best_season": "May to October",
+      "access": {
+        "1": "limited",
+        "2": "limited",
+        "3": "limited",
+        "4": "open",
+        "5": "open",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "open",
+        "11": "limited",
+        "12": "limited"
+      },
+      "requires_4x4": false,
+      "route_pass": null,
+      "activities": [
+        {
+          "text": "Visit the natural hot springs",
+          "tags": [
+            "hot springs",
+            "relaxation"
+          ]
+        },
+        {
+          "text": "See the Lotkoh Valley villages and stream views",
+          "tags": [
+            "nature",
+            "photography"
+          ]
+        }
+      ],
+      "advisory": "Mountain road; winter snow can restrict access. Published elevations differ (about 1,860 to 2,550 m); the higher value is used.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Garam_Chashma",
+        "https://www.apricottours.pk/tours/garam-chashma-tour"
+      ]
+    },
+    {
+      "id": "birmoghlasht",
+      "name": "Birmoghlasht (Chitral Gol National Park)",
+      "location": "Above Chitral Town",
+      "latitude": 35.8845,
+      "longitude": 71.7662,
+      "elevation_m": 2743,
+      "distance_km": 15,
+      "duration_hours": 2.0,
+      "best_season": "May to October",
+      "access": {
+        "1": "limited",
+        "2": "limited",
+        "3": "limited",
+        "4": "limited",
+        "5": "open",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "open",
+        "11": "limited",
+        "12": "limited"
+      },
+      "requires_4x4": true,
+      "route_pass": null,
+      "activities": [
+        {
+          "text": "See the old summer fort of the former Mehtar",
+          "tags": [
+            "culture",
+            "photography"
+          ]
+        },
+        {
+          "text": "Look for wildlife such as markhor (sightings are not guaranteed)",
+          "tags": [
+            "nature"
+          ]
+        }
+      ],
+      "advisory": "Steep, slow jeep track climbing about 1,340 m. Snow is likely to affect it in winter. Check park entry rules.",
+      "sources": [
+        "https://www.dangerousroads.org/asia/pakistan/10192-the-challenging-road-to-chitral-gol-np.html",
+        "https://en.wikipedia.org/wiki/Birmoghlasht_Summer_Fort"
+      ]
+    },
+    {
+      "id": "booni_qaqlasht",
+      "name": "Booni and Qaqlasht Meadows",
+      "location": "Upper Chitral",
+      "latitude": 36.2728,
+      "longitude": 72.2597,
+      "elevation_m": 2500,
+      "distance_km": 75,
+      "duration_hours": 3.0,
+      "best_season": "April to September",
+      "access": {
+        "1": "limited",
+        "2": "limited",
+        "3": "limited",
+        "4": "open",
+        "5": "open",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "open",
+        "11": "limited",
+        "12": "limited"
+      },
+      "requires_4x4": false,
+      "route_pass": null,
+      "activities": [
+        {
+          "text": "Spend time in Booni town and along the Mastuj River",
+          "tags": [
+            "culture",
+            "relaxation"
+          ]
+        },
+        {
+          "text": "Visit Qaqlasht Meadows (festival usually in April; confirm dates)",
+          "tags": [
+            "nature",
+            "photography"
+          ]
+        }
+      ],
+      "advisory": "Booni is at about 2,085 m and the meadows at about 2,500 m (used here). Colder than lower Chitral.",
+      "sources": [
+        "https://guidetopakistan.pk/?p=4155",
+        "https://en.wikipedia.org/wiki/Buni"
+      ]
+    },
+    {
+      "id": "mastuj",
+      "name": "Mastuj",
+      "location": "Upper Chitral",
+      "latitude": 36.2833,
+      "longitude": 72.5167,
+      "elevation_m": 2359,
+      "distance_km": 116,
+      "duration_hours": 4.5,
+      "best_season": "May to October",
+      "access": {
+        "1": "limited",
+        "2": "limited",
+        "3": "limited",
+        "4": "open",
+        "5": "open",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "open",
+        "11": "limited",
+        "12": "limited"
+      },
+      "requires_4x4": false,
+      "route_pass": null,
+      "activities": [
+        {
+          "text": "Explore Mastuj village and valley views",
+          "tags": [
+            "culture",
+            "nature",
+            "photography"
+          ]
+        }
+      ],
+      "advisory": "Long valley drive; snow and slides can disrupt it. Distance is from an older published table.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mastuj_Tehsil",
+        "https://ptdc11.blogspot.com/p/blog-page_3720.html"
+      ]
+    },
+    {
+      "id": "shandur",
+      "name": "Shandur Pass",
+      "location": "Upper Chitral / Gilgit-Baltistan boundary",
+      "latitude": 36.0756,
+      "longitude": 72.5201,
+      "elevation_m": 3720,
+      "distance_km": 150,
+      "duration_hours": 7.0,
+      "best_season": "Late June to early September",
+      "access": {
+        "1": "typically_closed",
+        "2": "typically_closed",
+        "3": "typically_closed",
+        "4": "typically_closed",
+        "5": "limited",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "limited",
+        "11": "typically_closed",
+        "12": "typically_closed"
+      },
+      "requires_4x4": true,
+      "route_pass": "Shandur Pass (3,720 m)",
+      "activities": [
+        {
+          "text": "See the Shandur plateau, lake and polo ground",
+          "tags": [
+            "nature",
+            "photography"
+          ]
+        }
+      ],
+      "advisory": "Snowbound for much of the year. Sources disagree on opening dates (some say late April to early November). The administration can close it even after snow clearance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shandur_Pass",
+        "https://guidetopakistan.pk/?p=1338",
+        "https://www.chitraltoday.net/2020/06/01/shandur-pass-to-remain-closed-till-further-order/?amp"
+      ]
+    },
+    {
+      "id": "broghil",
+      "name": "Broghil Valley",
+      "location": "Far north of Upper Chitral",
+      "latitude": 36.8836,
+      "longitude": 73.3503,
+      "elevation_m": 3798,
+      "distance_km": 250,
+      "duration_hours": 12.0,
+      "best_season": "June to September",
+      "access": {
+        "1": "typically_closed",
+        "2": "typically_closed",
+        "3": "typically_closed",
+        "4": "typically_closed",
+        "5": "limited",
+        "6": "open",
+        "7": "open",
+        "8": "open",
+        "9": "open",
+        "10": "limited",
+        "11": "typically_closed",
+        "12": "typically_closed"
+      },
+      "requires_4x4": true,
+      "route_pass": "Broghil area (pass 3,798 m)",
+      "activities": [
+        {
+          "text": "Explore Broghil Valley National Park landscapes",
+          "tags": [
+            "nature",
+            "photography"
+          ]
+        }
+      ],
+      "advisory": "Very remote; valley elevations start around 3,280 m (pass height used here). Take a local guide and confirm permit requirements before travel.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Broghil_Valley_National_Park",
+        "https://en.wikipedia.org/wiki/Broghil_Pass",
+        "https://www.paradigmshift.com.pk/broghil-valley/"
+      ]
+    }
+  ]
+}
